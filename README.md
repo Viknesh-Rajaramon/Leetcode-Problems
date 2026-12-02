@@ -551,6 +551,7 @@
 | 4088 | [Difference Between Peaks and Valleys](https://leetcode.com/problems/difference-between-peaks-and-valleys/) | [Python3](Algorithms/Easy/4088_Difference_Between_Peaks_and_Valleys/Python3.py), [Go](Algorithms/Easy/4088_Difference_Between_Peaks_and_Valleys/Go.go), [C++](Algorithms/Easy/4088_Difference_Between_Peaks_and_Valleys/C++.cpp) |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [Python3](Algorithms/Easy/4092_Binary_Digit_Score/Python3.py), [Go](Algorithms/Easy/4092_Binary_Digit_Score/Go.go), [C++](Algorithms/Easy/4092_Binary_Digit_Score/C++.cpp) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [Python3](Algorithms/Easy/4097_Minimum_Value_of_Merged_Integers/Python3.py), [Go](Algorithms/Easy/4097_Minimum_Value_of_Merged_Integers/Go.go), [C++](Algorithms/Easy/4097_Minimum_Value_of_Merged_Integers/C++.cpp) |
+| 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [Python3](Algorithms/Easy/4111_Count_Consistent_Subarrays_I/Python3.py), [Go](Algorithms/Easy/4111_Count_Consistent_Subarrays_I/Go.go), [C++](Algorithms/Easy/4111_Count_Consistent_Subarrays_I/C++.cpp) |
 
 
 ### Medium
@@ -1273,6 +1274,8 @@
 | 4106 | [Find Mismatched Segments Between Two Strings](https://leetcode.com/problems/find-mismatched-segments-between-two-strings/) | [Python3](Algorithms/Medium/4106_Find_Mismatched_Segments_Between_Two_Strings/Python3.py), [Go](Algorithms/Medium/4106_Find_Mismatched_Segments_Between_Two_Strings/Go.go), [C++](Algorithms/Medium/4106_Find_Mismatched_Segments_Between_Two_Strings/C++.cpp) |
 | 4107 | [Count Valid Suffix Sorts I](https://leetcode.com/problems/count-valid-suffix-sorts-i/) | [Python3](Algorithms/Medium/4107_Count_Valid_Suffix_Sorts_I/Python3.py), [Go](Algorithms/Medium/4107_Count_Valid_Suffix_Sorts_I/Go.go), [C++](Algorithms/Medium/4107_Count_Valid_Suffix_Sorts_I/C++.cpp) |
 | 4108 | [Minimum Cost to Make Red Nodes Connected](https://leetcode.com/problems/minimum-cost-to-make-red-nodes-connected/) | [Python3](Algorithms/Medium/4108_Minimum_Cost_to_Make_Red_Nodes_Connected/Python3.py), [Go](Algorithms/Medium/4108_Minimum_Cost_to_Make_Red_Nodes_Connected/Go.go), [C++](Algorithms/Medium/4108_Minimum_Cost_to_Make_Red_Nodes_Connected/C++.cpp) |
+| 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [Python3](Algorithms/Medium/4112_Maximize_Score_After_Zeroing_Subtrees/Python3.py), [Go](Algorithms/Medium/4112_Maximize_Score_After_Zeroing_Subtrees/Go.go), [C++](Algorithms/Medium/4112_Maximize_Score_After_Zeroing_Subtrees/C++.cpp) |
+| 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [Python3](Algorithms/Medium/4113_Game_of_Divisible_Sums/Python3.py), [Go](Algorithms/Medium/4113_Game_of_Divisible_Sums/Go.go), [C++](Algorithms/Medium/4113_Game_of_Divisible_Sums/C++.cpp) |
 
 ### Hard
 
@@ -1520,6 +1523,7 @@
 | 4100 | [Minimum Cost Path With Even XOR Parity](https://leetcode.com/problems/minimum-cost-path-with-even-xor-parity/) | [Python3](Algorithms/Hard/4100_Minimum_Cost_Path_With_Even_XOR_Parity/Python3.py), [Go](Algorithms/Hard/4100_Minimum_Cost_Path_With_Even_XOR_Parity/Go.go), [C++](Algorithms/Hard/4100_Minimum_Cost_Path_With_Even_XOR_Parity/C++.cpp) |
 | 4105 | [Repeated String Match II](https://leetcode.com/problems/repeated-string-match-ii/) | [Python3](Algorithms/Hard/4105_Repeated_String_Match_II/Python3.py), [Go](Algorithms/Hard/4105_Repeated_String_Match_II/Go.go), [C++](Algorithms/Hard/4105_Repeated_String_Match_II/C++.cpp) |
 | 4109 | [Count Valid Suffix Sorts II](https://leetcode.com/problems/count-valid-suffix-sorts-ii/) | [Python3](Algorithms/Hard/4109_Count_Valid_Suffix_Sorts_II/Python3.py), [Go](Algorithms/Hard/4109_Count_Valid_Suffix_Sorts_II/Go.go), [C++](Algorithms/Hard/4109_Count_Valid_Suffix_Sorts_II/C++.cpp) |
+| 4114 | [Count Consistent Subarrays II](https://leetcode.com/problems/count-consistent-subarrays-ii/) | [Python3](Algorithms/Hard/4114_Count_Consistent_Subarrays_II/Python3.py), [Go](Algorithms/Hard/4114_Count_Consistent_Subarrays_II/Go.go), [C++](Algorithms/Hard/4114_Count_Consistent_Subarrays_II/C++.cpp) |
 
 
 ## Database
