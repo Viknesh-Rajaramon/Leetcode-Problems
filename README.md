@@ -552,6 +552,7 @@
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [Python3](Algorithms/Easy/4092_Binary_Digit_Score/Python3.py), [Go](Algorithms/Easy/4092_Binary_Digit_Score/Go.go), [C++](Algorithms/Easy/4092_Binary_Digit_Score/C++.cpp) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [Python3](Algorithms/Easy/4097_Minimum_Value_of_Merged_Integers/Python3.py), [Go](Algorithms/Easy/4097_Minimum_Value_of_Merged_Integers/Go.go), [C++](Algorithms/Easy/4097_Minimum_Value_of_Merged_Integers/C++.cpp) |
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [Python3](Algorithms/Easy/4111_Count_Consistent_Subarrays_I/Python3.py), [Go](Algorithms/Easy/4111_Count_Consistent_Subarrays_I/Go.go), [C++](Algorithms/Easy/4111_Count_Consistent_Subarrays_I/C++.cpp) |
+| 4116 | [Assign Umbrella on Rainy Days](https://leetcode.com/problems/assign-umbrella-on-rainy-days/) | [Python3](Algorithms/Easy/4116_Assign_Umbrella_on_Rainy_Days/Python3.py), [Go](Algorithms/Easy/4116_Assign_Umbrella_on_Rainy_Days/Go.go), [C++](Algorithms/Easy/4116_Assign_Umbrella_on_Rainy_Days/C++.cpp) |
 
 
 ### Medium
@@ -1276,6 +1277,8 @@
 | 4108 | [Minimum Cost to Make Red Nodes Connected](https://leetcode.com/problems/minimum-cost-to-make-red-nodes-connected/) | [Python3](Algorithms/Medium/4108_Minimum_Cost_to_Make_Red_Nodes_Connected/Python3.py), [Go](Algorithms/Medium/4108_Minimum_Cost_to_Make_Red_Nodes_Connected/Go.go), [C++](Algorithms/Medium/4108_Minimum_Cost_to_Make_Red_Nodes_Connected/C++.cpp) |
 | 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [Python3](Algorithms/Medium/4112_Maximize_Score_After_Zeroing_Subtrees/Python3.py), [Go](Algorithms/Medium/4112_Maximize_Score_After_Zeroing_Subtrees/Go.go), [C++](Algorithms/Medium/4112_Maximize_Score_After_Zeroing_Subtrees/C++.cpp) |
 | 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [Python3](Algorithms/Medium/4113_Game_of_Divisible_Sums/Python3.py), [Go](Algorithms/Medium/4113_Game_of_Divisible_Sums/Go.go), [C++](Algorithms/Medium/4113_Game_of_Divisible_Sums/C++.cpp) |
+| 4117 | [Minimum Range After Sum Operations](https://leetcode.com/problems/minimum-range-after-sum-operations/) | [Python3](Algorithms/Medium/4117_Minimum_Range_After_Sum_Operations/Python3.py), [Go](Algorithms/Medium/4117_Minimum_Range_After_Sum_Operations/Go.go), [C++](Algorithms/Medium/4117_Minimum_Range_After_Sum_Operations/C++.cpp) |
+| 4118 | [Minimum Operations to Make Mountain Array I](https://leetcode.com/problems/minimum-operations-to-make-mountain-array-i/) | [Python3](Algorithms/Medium/4118_Minimum_Operations_to_Make_Mountain_Array_I/Python3.py), [Go](Algorithms/Medium/4118_Minimum_Operations_to_Make_Mountain_Array_I/Go.go), [C++](Algorithms/Medium/4118_Minimum_Operations_to_Make_Mountain_Array_I/C++.cpp) |
 
 ### Hard
 
@@ -1524,6 +1527,7 @@
 | 4105 | [Repeated String Match II](https://leetcode.com/problems/repeated-string-match-ii/) | [Python3](Algorithms/Hard/4105_Repeated_String_Match_II/Python3.py), [Go](Algorithms/Hard/4105_Repeated_String_Match_II/Go.go), [C++](Algorithms/Hard/4105_Repeated_String_Match_II/C++.cpp) |
 | 4109 | [Count Valid Suffix Sorts II](https://leetcode.com/problems/count-valid-suffix-sorts-ii/) | [Python3](Algorithms/Hard/4109_Count_Valid_Suffix_Sorts_II/Python3.py), [Go](Algorithms/Hard/4109_Count_Valid_Suffix_Sorts_II/Go.go), [C++](Algorithms/Hard/4109_Count_Valid_Suffix_Sorts_II/C++.cpp) |
 | 4114 | [Count Consistent Subarrays II](https://leetcode.com/problems/count-consistent-subarrays-ii/) | [Python3](Algorithms/Hard/4114_Count_Consistent_Subarrays_II/Python3.py), [Go](Algorithms/Hard/4114_Count_Consistent_Subarrays_II/Go.go), [C++](Algorithms/Hard/4114_Count_Consistent_Subarrays_II/C++.cpp) |
+| 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [Python3](Algorithms/Hard/4119_Minimum_Set_Bits_in_a_Valid_Integer/Python3.py), [Go](Algorithms/Hard/4119_Minimum_Set_Bits_in_a_Valid_Integer/Go.go), [C++](Algorithms/Hard/4119_Minimum_Set_Bits_in_a_Valid_Integer/C++.cpp) |
 
 
 ## Database
