@@ -554,6 +554,7 @@
 | 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [Python3](Algorithms/Easy/4111_Count_Consistent_Subarrays_I/Python3.py), [Go](Algorithms/Easy/4111_Count_Consistent_Subarrays_I/Go.go), [C++](Algorithms/Easy/4111_Count_Consistent_Subarrays_I/C++.cpp) |
 | 4116 | [Assign Umbrella on Rainy Days](https://leetcode.com/problems/assign-umbrella-on-rainy-days/) | [Python3](Algorithms/Easy/4116_Assign_Umbrella_on_Rainy_Days/Python3.py), [Go](Algorithms/Easy/4116_Assign_Umbrella_on_Rainy_Days/Go.go), [C++](Algorithms/Easy/4116_Assign_Umbrella_on_Rainy_Days/C++.cpp) |
 | 4120 | [Count Dominant Elements](https://leetcode.com/problems/count-dominant-elements/) | [Python3](Algorithms/Easy/4120_Count_Dominant_Elements/Python3.py), [Go](Algorithms/Easy/4120_Count_Dominant_Elements/Go.go), [C++](Algorithms/Easy/4120_Count_Dominant_Elements/C++.cpp) |
+| 4125 | [Find the Mirror Exception](https://leetcode.com/problems/find-the-mirror-exception/) | [Python3](Algorithms/Easy/4125_Find_the_Mirror_Exception/Python3.py), [Go](Algorithms/Easy/4125_Find_the_Mirror_Exception/Go.go), [C++](Algorithms/Easy/4125_Find_the_Mirror_Exception/C++.cpp) |
 
 
 ### Medium
@@ -1282,6 +1283,8 @@
 | 4118 | [Minimum Operations to Make Mountain Array I](https://leetcode.com/problems/minimum-operations-to-make-mountain-array-i/) | [Python3](Algorithms/Medium/4118_Minimum_Operations_to_Make_Mountain_Array_I/Python3.py), [Go](Algorithms/Medium/4118_Minimum_Operations_to_Make_Mountain_Array_I/Go.go), [C++](Algorithms/Medium/4118_Minimum_Operations_to_Make_Mountain_Array_I/C++.cpp) |
 | 4121 | [Minimum Cost to Make All Array Elements Equal](https://leetcode.com/problems/minimum-cost-to-make-all-array-elements-equal/) | [Python3](Algorithms/Medium/4121_Minimum_Cost_to_Make_All_Array_Elements_Equal/Python3.py), [Go](Algorithms/Medium/4121_Minimum_Cost_to_Make_All_Array_Elements_Equal/Go.go), [C++](Algorithms/Medium/4121_Minimum_Cost_to_Make_All_Array_Elements_Equal/C++.cpp) |
 | 4122 | [Earliest Signal Activation Times](https://leetcode.com/problems/earliest-signal-activation-times/) | [Python3](Algorithms/Medium/4122_Earliest_Signal_Activation_Times/Python3.py), [Go](Algorithms/Medium/4122_Earliest_Signal_Activation_Times/Go.go), [C++](Algorithms/Medium/4122_Earliest_Signal_Activation_Times/C++.cpp) |
+| 4126 | [Count Valid K-Distance Strings](https://leetcode.com/problems/count-valid-k-distance-strings/) | [Python3](Algorithms/Medium/4126_Count_Valid_K-Distance_Strings/Python3.py), [Go](Algorithms/Medium/4126_Count_Valid_K-Distance_Strings/Go.go), [C++](Algorithms/Medium/4126_Count_Valid_K-Distance_Strings/C++.cpp) |
+| 4127 | [Maximum Billboard Revenue](https://leetcode.com/problems/maximum-billboard-revenue/) | [Python3](Algorithms/Medium/4127_Maximum_Billboard_Revenue/Python3.py), [Go](Algorithms/Medium/4127_Maximum_Billboard_Revenue/Go.go), [C++](Algorithms/Medium/4127_Maximum_Billboard_Revenue/C++.cpp) |
 
 ### Hard
 
@@ -1533,6 +1536,7 @@
 | 4114 | [Count Consistent Subarrays II](https://leetcode.com/problems/count-consistent-subarrays-ii/) | [Python3](Algorithms/Hard/4114_Count_Consistent_Subarrays_II/Python3.py), [Go](Algorithms/Hard/4114_Count_Consistent_Subarrays_II/Go.go), [C++](Algorithms/Hard/4114_Count_Consistent_Subarrays_II/C++.cpp) |
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [Python3](Algorithms/Hard/4119_Minimum_Set_Bits_in_a_Valid_Integer/Python3.py), [Go](Algorithms/Hard/4119_Minimum_Set_Bits_in_a_Valid_Integer/Go.go), [C++](Algorithms/Hard/4119_Minimum_Set_Bits_in_a_Valid_Integer/C++.cpp) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [Python3](Algorithms/Hard/4123_Minimum_Cost_to_Delete_Array/Python3.py), [Go](Algorithms/Hard/4123_Minimum_Cost_to_Delete_Array/Go.go), [C++](Algorithms/Hard/4123_Minimum_Cost_to_Delete_Array/C++.cpp) |
+| 4128 | [Weighted Range Sum Queries](https://leetcode.com/problems/weighted-range-sum-queries/) | [Python3](Algorithms/Hard/4128_Weighted_Range_Sum_Queries/Python3.py), [Go](Algorithms/Hard/4128_Weighted_Range_Sum_Queries/Go.go), [C++](Algorithms/Hard/4128_Weighted_Range_Sum_Queries/C++.cpp) |
 
 
 ## Database
