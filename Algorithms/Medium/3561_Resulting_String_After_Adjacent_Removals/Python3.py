@@ -1,15 +1,13 @@
 class Solution:
     def resultingString(self, s: str) -> str:
         stack = []
-        ord_a = ord("a")
         for c in s:
-            if len(stack) == 0:
+            if not stack:
                 stack.append(c)
                 continue
 
-            prev_char = chr(ord_a + ((ord(c) - ord_a + 25) % 26))
-            next_char = chr(ord_a + ((ord(c) - ord_a + 1) % 26))
-            if stack[-1] == prev_char or stack[-1] == next_char:
+            diff = abs(ord(stack[-1]) - ord(c))
+            if stack and diff == 1 or diff == 25:
                 stack.pop()
             else:
                 stack.append(c)
