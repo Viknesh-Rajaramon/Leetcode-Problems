@@ -1285,6 +1285,9 @@
 | 4122 | [Earliest Signal Activation Times](https://leetcode.com/problems/earliest-signal-activation-times/) | [Python3](Algorithms/Medium/4122_Earliest_Signal_Activation_Times/Python3.py), [Go](Algorithms/Medium/4122_Earliest_Signal_Activation_Times/Go.go), [C++](Algorithms/Medium/4122_Earliest_Signal_Activation_Times/C++.cpp) |
 | 4126 | [Count Valid K-Distance Strings](https://leetcode.com/problems/count-valid-k-distance-strings/) | [Python3](Algorithms/Medium/4126_Count_Valid_K-Distance_Strings/Python3.py), [Go](Algorithms/Medium/4126_Count_Valid_K-Distance_Strings/Go.go), [C++](Algorithms/Medium/4126_Count_Valid_K-Distance_Strings/C++.cpp) |
 | 4127 | [Maximum Billboard Revenue](https://leetcode.com/problems/maximum-billboard-revenue/) | [Python3](Algorithms/Medium/4127_Maximum_Billboard_Revenue/Python3.py), [Go](Algorithms/Medium/4127_Maximum_Billboard_Revenue/Go.go), [C++](Algorithms/Medium/4127_Maximum_Billboard_Revenue/C++.cpp) |
+| 4130 | [Time Needed to Receive Candy](https://leetcode.com/problems/time-needed-to-receive-candy/) | [Python3](Algorithms/Medium/4130_Time_Needed_to_Receive_Candy/Python3.py), [Go](Algorithms/Medium/4130_Time_Needed_to_Receive_Candy/Go.go), [C++](Algorithms/Medium/4130_Time_Needed_to_Receive_Candy/C++.cpp) |
+| 4131 | [Decrypt the Message](https://leetcode.com/problems/decrypt-the-message/) | [Python3](Algorithms/Medium/4131_Decrypt_the_Message/Python3.py), [Go](Algorithms/Medium/4131_Decrypt_the_Message/Go.go), [C++](Algorithms/Medium/4131_Decrypt_the_Message/C++.cpp) |
+| 4132 | [Valid Prefix Sum Rearrangement](https://leetcode.com/problems/valid-prefix-sum-rearrangement/) | [Python3](Algorithms/Medium/4132_Valid_Prefix_Sum_Rearrangement/Python3.py), [Go](Algorithms/Medium/4132_Valid_Prefix_Sum_Rearrangement/Go.go), [C++](Algorithms/Medium/4132_Valid_Prefix_Sum_Rearrangement/C++.cpp) |
 
 ### Hard
 
@@ -1538,6 +1541,7 @@
 | 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [Python3](Algorithms/Hard/4119_Minimum_Set_Bits_in_a_Valid_Integer/Python3.py), [Go](Algorithms/Hard/4119_Minimum_Set_Bits_in_a_Valid_Integer/Go.go), [C++](Algorithms/Hard/4119_Minimum_Set_Bits_in_a_Valid_Integer/C++.cpp) |
 | 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [Python3](Algorithms/Hard/4123_Minimum_Cost_to_Delete_Array/Python3.py), [Go](Algorithms/Hard/4123_Minimum_Cost_to_Delete_Array/Go.go), [C++](Algorithms/Hard/4123_Minimum_Cost_to_Delete_Array/C++.cpp) |
 | 4128 | [Weighted Range Sum Queries](https://leetcode.com/problems/weighted-range-sum-queries/) | [Python3](Algorithms/Hard/4128_Weighted_Range_Sum_Queries/Python3.py), [Go](Algorithms/Hard/4128_Weighted_Range_Sum_Queries/Go.go), [C++](Algorithms/Hard/4128_Weighted_Range_Sum_Queries/C++.cpp) |
+| 4133 | [Longest Mirror Subsequence](https://leetcode.com/problems/longest-mirror-subsequence/) | [Python3](Algorithms/Hard/4133_Longest_Mirror_Subsequence/Python3.py), [Go](Algorithms/Hard/4133_Longest_Mirror_Subsequence/Go.go), [C++](Algorithms/Hard/4133_Longest_Mirror_Subsequence/C++.cpp) |
 
 
 ## Database
