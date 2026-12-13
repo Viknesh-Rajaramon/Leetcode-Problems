@@ -272,7 +272,7 @@
 | 1827 | [Minimum Operations to Make the Array Increasing](https://leetcode.com/problems/minimum-operations-to-make-the-array-increasing/) | [Python3](Algorithms/Easy/1827_Minimum_Operations_to_Make_the_Array_Increasing/Python3.py), Go, C++ |
 | 1832 | [Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram/) | [Python3](Algorithms/Easy/1832_Check_if_the_Sentence_Is_Pangram/Python3.py), Go, C++ |
 | 1837 | [Sum of Digits in Base K](https://leetcode.com/problems/sum-of-digits-in-base-k/) | [Python3](Algorithms/Easy/1837_Sum_of_Digits_in_Base_K/Python3.py), Go, C++ |
-| 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | [Python3](Algorithms/Easy/1844_Replace_All_Digits_with_Characters/Python3.py), Go, C++ |
+| 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | [Python3](Algorithms/Easy/1844_Replace_All_Digits_with_Characters/Python3.py), [Go](Algorithms/Easy/1844_Replace_All_Digits_with_Characters/Go.go), [C++](Algorithms/Easy/1844_Replace_All_Digits_with_Characters/C++.cpp) |
 | 1848 | [Minimum Distance to the Target Element](https://leetcode.com/problems/minimum-distance-to-the-target-element/) | [Python3](Algorithms/Easy/1848_Minimum_Distance_to_the_Target_Element/Python3.py), Go, C++ |
 | 1859 | [Sorting the Sentence](https://leetcode.com/problems/sorting-the-sentence/) | [Python3](Algorithms/Easy/1859_Sorting_the_Sentence/Python3.py), Go, C++ |
 | 1863 | [Sum of All Subset XOR Totals](https://leetcode.com/problems/sum-of-all-subset-xor-totals/) | [Python3](Algorithms/Easy/1863_Sum_of_All_Subset_XOR_Totals/Python3.py), Go, C++ |
