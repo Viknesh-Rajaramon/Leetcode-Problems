@@ -2,33 +2,45 @@ from typing import List
 
 class Solution:
     def longestArithmetic(self, nums: List[int]) -> int:
-        n = len(nums)
-        if n <= 2:
-            return n
-        
-        left = [2] * n
-        for i in range(n-2):
-            if nums[i+2]-nums[i+1] == nums[i+1]-nums[i]:
-                left[i+2] = left[i+1] + 1
-        
-        right = [2] * n
-        for i in range(n-3, -1, -1):
-            if nums[i+2]-nums[i+1] == nums[i+1]-nums[i]:
-                right[i] = right[i+1] + 1
-        
-        result = max(max(left), max(right)) + 1
-        for i in range(1, n-1):
-            if (nums[i+1] - nums[i-1])%2:
+        result, n, l, r, prev = 3, len(nums), 0, 2, nums[1]
+        d = prev - nums[0]
+        while r < n:
+            curr = nums[r]
+            d2 = curr - prev
+            if d2 == d:
+                prev = curr
+                r += 1
                 continue
-            
-            diff = (nums[i+1] - nums[i-1]) // 2
-            l, r = 1, 1
-            if i >= 2 and nums[i-1] - nums[i-2] == diff:
-                l = left[i-1]
-            
-            if i+2 < n and nums[i+2] - nums[i+1] == diff:
-                r = right[i+1]
-            
-            result = max(result, l+r+1)
 
-        return min(result, n)
+            two_d = d << 1
+            if r+1 < n and (nums[r+1] - prev) == two_d:
+                i = r+2
+                i_prev = nums[r+1]
+                while i < n and nums[i] - i_prev == d:
+                    i_prev = nums[i]
+                    i += 1
+                
+                result = max(result, i-l)
+                if i > r+2:
+                    l, r, prev = r+1, i, i_prev
+                    if n-l+2 <= result:
+                        return result
+                    
+                    continue
+            elif l > 1 and (nums[l] - nums[l-2]) == two_d:
+                result = max(result, r-l+2)
+            else:
+                result = max(result, r-l+1)
+
+            d, l, prev = d2, r-1, curr
+            if n-l+2 <= result:
+                return result
+            
+            r += 1
+
+        if l > 1 and (nums[l] - nums[l-2]) == (d << 1):
+            result = max(result, n-l+2)
+        else:
+            result = max(result, n-l + (1 if l > 0 else 0))
+
+        return result
