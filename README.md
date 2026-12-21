@@ -558,6 +558,7 @@
 | 4125 | [Find the Mirror Exception](https://leetcode.com/problems/find-the-mirror-exception/) | [Python3](Algorithms/Easy/4125_Find_the_Mirror_Exception/Python3.py), [Go](Algorithms/Easy/4125_Find_the_Mirror_Exception/Go.go), [C++](Algorithms/Easy/4125_Find_the_Mirror_Exception/C++.cpp) |
 | 4134 | [K-Step Array Simulation](https://leetcode.com/problems/k-step-array-simulation/) | [Python3](Algorithms/Easy/4134_K-Step_Array_Simulation/Python3.py), [Go](Algorithms/Easy/4134_K-Step_Array_Simulation/Go.go), [C++](Algorithms/Easy/4134_K-Step_Array_Simulation/C++.cpp) |
 | 4139 | [Longest Subsequence With Prime Differences I](https://leetcode.com/problems/longest-subsequence-with-prime-differences-i/) | [Python3](Algorithms/Easy/4139_Longest_Subsequence_With_Prime_Differences_I/Python3.py), [Go](Algorithms/Easy/4139_Longest_Subsequence_With_Prime_Differences_I/Go.go), [C++](Algorithms/Easy/4139_Longest_Subsequence_With_Prime_Differences_I/C++.cpp) |
+| 4144 | [Sum of Subarray Extremum Ratios I](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-i/) | [Python3](Algorithms/Easy/4144_Sum_of_Subarray_Extremum_Ratios_I/Python3.py), [Go](Algorithms/Easy/4144_Sum_of_Subarray_Extremum_Ratios_I/Go.go), [C++](Algorithms/Easy/4144_Sum_of_Subarray_Extremum_Ratios_I/C++.cpp) |
 
 
 ### Medium
@@ -1300,6 +1301,8 @@
 | 4136 | [Minimum Operations to Make Array Palindromic](https://leetcode.com/problems/minimum-operations-to-make-array-palindromic/) | [Python3](Algorithms/Medium/4136_Minimum_Operations_to_Make_Array_Palindromic/Python3.py), [Go](Algorithms/Medium/4136_Minimum_Operations_to_Make_Array_Palindromic/Go.go), [C++](Algorithms/Medium/4136_Minimum_Operations_to_Make_Array_Palindromic/C++.cpp) |
 | 4140 | [Count Pairs With Equal Digit Sum and Index Gap](https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/) | [Python3](Algorithms/Medium/4140_Count_Pairs_With_Equal_Digit_Sum_and_Index_Gap/Python3.py), [Go](Algorithms/Medium/4140_Count_Pairs_With_Equal_Digit_Sum_and_Index_Gap/Go.go), [C++](Algorithms/Medium/4140_Count_Pairs_With_Equal_Digit_Sum_and_Index_Gap/C++.cpp) |
 | 4141 | [Longest Subsequence With Prime Differences II](https://leetcode.com/problems/longest-subsequence-with-prime-differences-ii/) | [Python3](Algorithms/Medium/4141_Longest_Subsequence_With_Prime_Differences_II/Python3.py), [Go](Algorithms/Medium/4141_Longest_Subsequence_With_Prime_Differences_II/Go.go), [C++](Algorithms/Medium/4141_Longest_Subsequence_With_Prime_Differences_II/C++.cpp) |
+| 4145 | [Count Subarrays With Exactly Two Equal Endpoints](https://leetcode.com/problems/count-subarrays-with-exactly-two-equal-endpoints/) | [Python3](Algorithms/Medium/4145_Count_Subarrays_With_Exactly_Two_Equal_Endpoints/Python3.py), [Go](Algorithms/Medium/4145_Count_Subarrays_With_Exactly_Two_Equal_Endpoints/Go.go), [C++](Algorithms/Medium/4145_Count_Subarrays_With_Exactly_Two_Equal_Endpoints/C++.cpp) |
+| 4146 | [Maximum Score With Switching and Decay Penalties I](https://leetcode.com/problems/maximum-score-with-switching-and-decay-penalties-i/) | [Python3](Algorithms/Medium/4146_Maximum_Score_With_Switching_and_Decay_Penalties_I/Python3.py), [Go](Algorithms/Medium/4146_Maximum_Score_With_Switching_and_Decay_Penalties_I/Go.go), [C++](Algorithms/Medium/4146_Maximum_Score_With_Switching_and_Decay_Penalties_I/C++.cpp) |
 
 ### Hard
 
@@ -1560,6 +1563,7 @@
 | 4133 | [Longest Mirror Subsequence](https://leetcode.com/problems/longest-mirror-subsequence/) | [Python3](Algorithms/Hard/4133_Longest_Mirror_Subsequence/Python3.py), [Go](Algorithms/Hard/4133_Longest_Mirror_Subsequence/Go.go), [C++](Algorithms/Hard/4133_Longest_Mirror_Subsequence/C++.cpp) |
 | 4137 | [Sort Array Using Prefix Reversals II](https://leetcode.com/problems/sort-array-using-prefix-reversals-ii/) | [Python3](Algorithms/Hard/4137_Sort_Array_Using_Prefix_Reversals_II/Python3.py), [Go](Algorithms/Hard/4137_Sort_Array_Using_Prefix_Reversals_II/Go.go), [C++](Algorithms/Hard/4137_Sort_Array_Using_Prefix_Reversals_II/C++.cpp) |
 | 4142 | [Smallest Balanced Split Queries](https://leetcode.com/problems/smallest-balanced-split-queries/) | [Python3](Algorithms/Hard/4142_Smallest_Balanced_Split_Queries/Python3.py), [Go](Algorithms/Hard/4142_Smallest_Balanced_Split_Queries/Go.go), [C++](Algorithms/Hard/4142_Smallest_Balanced_Split_Queries/C++.cpp) |
+| 4147 | [Sum of Subarray Extremum Ratios II](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-ii/) | [Python3](Algorithms/Hard/4147_Sum_of_Subarray_Extremum_Ratios_II/Python3.py), [Go](Algorithms/Hard/4147_Sum_of_Subarray_Extremum_Ratios_II/Go.go), [C++](Algorithms/Hard/4147_Sum_of_Subarray_Extremum_Ratios_II/C++.cpp) |
 
 
 ## Database
