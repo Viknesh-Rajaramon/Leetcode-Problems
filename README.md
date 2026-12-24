@@ -648,6 +648,7 @@
 | 274 | [H-Index](https://leetcode.com/problems/h-index/) | [Python3](Algorithms/Medium/274_H-Index/Python3.py), Go, C++ |
 | 304 | [Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/) | [Python3](Algorithms/Medium/304_Range_Sum_Query_2D_-_Immutable/Python3.py), Go, C++ |
 | 307 | [Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/) | [Python3](Algorithms/Medium/307_Range_Sum_Query_-_Mutable/Python3.py), Go, C++ |
+| 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | [Python3](Algorithms/Medium/319_Bulb_Switcher/Python3.py), [Go](Algorithms/Medium/319_Bulb_Switcher/Go.go), [C++](Algorithms/Medium/319_Bulb_Switcher/C++.cpp) |
 | 322 | [Coin Change](https://leetcode.com/problems/coin-change/) | [Python3](Algorithms/Medium/322_Coin_Change/Python3.py), Go, C++ |
 | 368 | [Largest Divisible Subset](https://leetcode.com/problems/largest-divisible-subset/) | [Python3](Algorithms/Medium/368_Largest_Divisible_Subset/Python3.py), Go, C++ |
 | 380 | [Insert Delete GetRandom O(1)](https://leetcode.com/problems/insert-delete-getrandom-o1/) | [Python3](Algorithms/Medium/380_Insert_Delete_GetRandom_O(1)/Python3.py), Go, C++ |
