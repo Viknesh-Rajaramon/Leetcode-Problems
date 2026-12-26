@@ -502,7 +502,7 @@
 | 3827 | [Count Monobit Integers](https://leetcode.com/problems/count-monobit-integers/) | [Python3](Algorithms/Easy/3827_Count_Monobit_Integers/Python3.py), Go, C++ |
 | 3833 | [Count Dominant Indices](https://leetcode.com/problems/count-dominant-indices/) | [Python3](Algorithms/Easy/3833_Count_Dominant_Indices/Python3.py), Go, C++ |
 | 3838 | [Weighted Word Mapping](https://leetcode.com/problems/weighted-word-mapping/) | [Python3](Algorithms/Easy/3838_Weighted_Word_Mapping/Python3.py), Go, C++ |
-| 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | [Python3](Algorithms/Easy/3842_Toggle_Light_Bulbs/Python3.py), Go, C++ |
+| 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | [Python3](Algorithms/Easy/3842_Toggle_Light_Bulbs/Python3.py), [Go](Algorithms/Easy/3842_Toggle_Light_Bulbs/Go.go), [C++](Algorithms/Easy/3842_Toggle_Light_Bulbs/C++.cpp) |
 | 3852 | [Smallest Pair With Different Frequencies](https://leetcode.com/problems/smallest-pair-with-different-frequencies/) | [Python3](Algorithms/Easy/3852_Smallest_Pair_With_Different_Frequencies/Python3.py), Go, C++ |
 | 3856 | [Trim Trailing Vowels](https://leetcode.com/problems/trim-trailing-vowels/) | [Python3](Algorithms/Easy/3856_Trim_Trailing_Vowels/Python3.py), Go, C++ |
 | 3861 | [Minimum Capacity Box](https://leetcode.com/problems/minimum-capacity-box/) | [Python3](Algorithms/Easy/3861_Minimum_Capacity_Box/Python3.py), Go, C++ |
