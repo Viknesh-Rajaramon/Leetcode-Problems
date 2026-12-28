@@ -560,6 +560,7 @@
 | 4139 | [Longest Subsequence With Prime Differences I](https://leetcode.com/problems/longest-subsequence-with-prime-differences-i/) | [Python3](Algorithms/Easy/4139_Longest_Subsequence_With_Prime_Differences_I/Python3.py), [Go](Algorithms/Easy/4139_Longest_Subsequence_With_Prime_Differences_I/Go.go), [C++](Algorithms/Easy/4139_Longest_Subsequence_With_Prime_Differences_I/C++.cpp) |
 | 4144 | [Sum of Subarray Extremum Ratios I](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-i/) | [Python3](Algorithms/Easy/4144_Sum_of_Subarray_Extremum_Ratios_I/Python3.py), [Go](Algorithms/Easy/4144_Sum_of_Subarray_Extremum_Ratios_I/Go.go), [C++](Algorithms/Easy/4144_Sum_of_Subarray_Extremum_Ratios_I/C++.cpp) |
 | 4148 | [Total Character Score](https://leetcode.com/problems/total-character-score/) | [Python3](Algorithms/Easy/4148_Total_Character_Score/Python3.py), [Go](Algorithms/Easy/4148_Total_Character_Score/Go.go), [C++](Algorithms/Easy/4148_Total_Character_Score/C++.cpp) |
+| 4153 | [Maximum Reachable Level](https://leetcode.com/problems/maximum-reachable-level/) | [Python3](Algorithms/Easy/4153_Maximum_Reachable_Level/Python3.py), [Go](Algorithms/Easy/4153_Maximum_Reachable_Level/Go.go), [C++](Algorithms/Easy/4153_Maximum_Reachable_Level/C++.cpp) |
 
 
 ### Medium
@@ -1308,6 +1309,8 @@
 | 4146 | [Maximum Score With Switching and Decay Penalties I](https://leetcode.com/problems/maximum-score-with-switching-and-decay-penalties-i/) | [Python3](Algorithms/Medium/4146_Maximum_Score_With_Switching_and_Decay_Penalties_I/Python3.py), [Go](Algorithms/Medium/4146_Maximum_Score_With_Switching_and_Decay_Penalties_I/Go.go), [C++](Algorithms/Medium/4146_Maximum_Score_With_Switching_and_Decay_Penalties_I/C++.cpp) |
 | 4149 | [Sum of Subarray Extremum Ratios III](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iii/) | [Python3](Algorithms/Medium/4149_Sum_of_Subarray_Extremum_Ratios_III/Python3.py), [Go](Algorithms/Medium/4149_Sum_of_Subarray_Extremum_Ratios_III/Go.go), [C++](Algorithms/Medium/4149_Sum_of_Subarray_Extremum_Ratios_III/C++.cpp) |
 | 4150 | [Count Good Arrays](https://leetcode.com/problems/count-good-arrays/) | [Python3](Algorithms/Medium/4150_Count_Good_Arrays/Python3.py), [Go](Algorithms/Medium/4150_Count_Good_Arrays/Go.go), [C++](Algorithms/Medium/4150_Count_Good_Arrays/C++.cpp) |
+| 4154 | [Permutation Difference Between Two Strings II](https://leetcode.com/problems/permutation-difference-between-two-strings-ii/) | [Python3](Algorithms/Medium/4154_Permutation_Difference_Between_Two_Strings_II/Python3.py), [Go](Algorithms/Medium/4154_Permutation_Difference_Between_Two_Strings_II/Go.go), [C++](Algorithms/Medium/4154_Permutation_Difference_Between_Two_Strings_II/C++.cpp) |
+| 4155 | [Number of Subarrays With Bitwise AND Equal to GCD I](https://leetcode.com/problems/number-of-subarrays-with-bitwise-and-equal-to-gcd-i/) | [Python3](Algorithms/Medium/4155_Number_of_Subarrays_With_Bitwise_AND_Equal_to_GCD_I/Python3.py), [Go](Algorithms/Medium/4155_Number_of_Subarrays_With_Bitwise_AND_Equal_to_GCD_I/Go.go), [C++](Algorithms/Medium/4155_Number_of_Subarrays_With_Bitwise_AND_Equal_to_GCD_I/C++.cpp) |
 
 ### Hard
 
@@ -1571,6 +1574,7 @@
 | 4142 | [Smallest Balanced Split Queries](https://leetcode.com/problems/smallest-balanced-split-queries/) | [Python3](Algorithms/Hard/4142_Smallest_Balanced_Split_Queries/Python3.py), [Go](Algorithms/Hard/4142_Smallest_Balanced_Split_Queries/Go.go), [C++](Algorithms/Hard/4142_Smallest_Balanced_Split_Queries/C++.cpp) |
 | 4147 | [Sum of Subarray Extremum Ratios II](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-ii/) | [Python3](Algorithms/Hard/4147_Sum_of_Subarray_Extremum_Ratios_II/Python3.py), [Go](Algorithms/Hard/4147_Sum_of_Subarray_Extremum_Ratios_II/Go.go), [C++](Algorithms/Hard/4147_Sum_of_Subarray_Extremum_Ratios_II/C++.cpp) |
 | 4151 | [Sum of Subarray Extremum Ratios IV](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iv/) | [Python3](Algorithms/Hard/4151_Sum_of_Subarray_Extremum_Ratios_IV/Python3.py), [Go](Algorithms/Hard/4151_Sum_of_Subarray_Extremum_Ratios_IV/Go.go), [C++](Algorithms/Hard/4151_Sum_of_Subarray_Extremum_Ratios_IV/C++.cpp) |
+| 4156 | [Number of Subarrays With Bitwise AND Equal to GCD II](https://leetcode.com/problems/number-of-subarrays-with-bitwise-and-equal-to-gcd-ii/) | [Python3](Algorithms/Hard/4156_Number_of_Subarrays_With_Bitwise_AND_Equal_to_GCD_II/Python3.py), [Go](Algorithms/Hard/4156_Number_of_Subarrays_With_Bitwise_AND_Equal_to_GCD_II/Go.go), [C++](Algorithms/Hard/4156_Number_of_Subarrays_With_Bitwise_AND_Equal_to_GCD_II/C++.cpp) |
 
 
 ## Database
