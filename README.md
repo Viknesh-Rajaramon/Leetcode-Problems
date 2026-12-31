@@ -265,7 +265,7 @@
 | 1773 | [Count Items Matching a Rule](https://leetcode.com/problems/count-items-matching-a-rule/) | [Python3](Algorithms/Easy/1773_Count_Items_Matching_a_Rule/Python3.py), Go, C++ |
 | 1784 | [Check if Binary String Has at Most One Segment of Ones](https://leetcode.com/problems/check-if-binary-string-has-at-most-one-segment-of-ones/) | [Python3](Algorithms/Easy/1784_Check_if_Binary_String_Has_at_Most_One_Segment_of_Ones/Python3.py), Go, C++ |
 | 1790 | [Check if One String Swap Can Make Strings Equal](https://leetcode.com/problems/check-if-one-string-swap-can-make-strings-equal/) | [Python3](Algorithms/Easy/1790_Check_if_One_String_Swap_Can_Make_Strings_Equal/Python3.py), Go, C++ |
-| 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | [Python3](Algorithms/Easy/1791_Find_Center_of_Star_Graph/Python3.py), Go, C++ |
+| 1791 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | [Python3](Algorithms/Easy/1791_Find_Center_of_Star_Graph/Python3.py), [Go](Algorithms/Easy/1791_Find_Center_of_Star_Graph/Go.go), [C+](Algorithms/Easy/1791_Find_Center_of_Star_Graph/C++.cpp)+ |
 | 1800 | [Maximum Ascending Subarray Sum](https://leetcode.com/problems/maximum-ascending-subarray-sum/) | [Python3](Algorithms/Easy/1800_Maximum_Ascending_Subarray_Sum/Python3.py), Go, C++ |
 | 1812 | [Determine Color of a Chessboard Square](https://leetcode.com/problems/determine-color-of-a-chessboard-square/) | [Python3](Algorithms/Easy/1812_Determine_Color_of_a_Chessboard_Square/Python3.py), Go, C++ |
 | 1816 | [Truncate Sentence](https://leetcode.com/problems/truncate-sentence/) | [Python3](Algorithms/Easy/1816_Truncate_Sentence/Python3.py), Go, C++ |
