@@ -63,7 +63,7 @@
 | 258 | [Add Digits](https://leetcode.com/problems/add-digits/) | [Python3](Algorithms/Easy/258_Add_Digits/Python3.py), Go, C++ |
 | 263 | [Ugly Number](https://leetcode.com/problems/ugly-number/) | [Python3](Algorithms/Easy/263_Ugly_Number/Python3.py), Go, C++ |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | [Python3](Algorithms/Easy/268_Missing_Number/Python3.py), Go, C++ |
-| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | [Python3](Algorithms/Easy/278_First_Bad_Version/Python3.py), Go, C++ |
+| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | [Python3](Algorithms/Easy/278_First_Bad_Version/Python3.py), [Go](Algorithms/Easy/278_First_Bad_Version/Go.go), [C++](Algorithms/Easy/278_First_Bad_Version/C++.cpp) |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | [Python3](Algorithms/Easy/283_Move_Zeroes/Python3.py), Go, C++ |
 | 290 | [Word Pattern](https://leetcode.com/problems/word-pattern/) | [Python3](Algorithms/Easy/290_Word_Pattern/Python3.py), Go, C++ |
 | 292 | [Nim Game](https://leetcode.com/problems/nim-game/) | [Python3](Algorithms/Easy/292_Nim_Game/Python3.py), Go, C++ |
